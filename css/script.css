@@ -1,0 +1,2073 @@
+
+/* =========================================
+   AKZ ARCHIVE
+   FIVE NIGHTS AT MY PORTFOLIO
+   CONSOLIDATED CSS
+========================================= */
+
+:root {
+    --bg: #080808;
+    --panel: #111;
+    --panel2: #191919;
+    --red: #b51f29;
+    --red-light: #e53945;
+    --text: #e5e5e5;
+    --muted: #999;
+    --border: #393939;
+}
+
+/* =========================================
+   1. RESET & GENERAL
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: "Share Tech Mono", monospace;
+    overflow-x: hidden;
+    line-height: 1.6;
+}
+
+p {
+    color: #aaa;
+}
+
+section {
+    position: relative;
+    width: 100%;
+    padding: 110px 8%;
+    scroll-margin-top: 65px;
+}
+
+.section-label {
+    color: var(--red-light);
+    font-size: 12px;
+    letter-spacing: 3px;
+    margin-bottom: 12px;
+}
+
+.section-title {
+    color: white;
+    font-family: "Special Elite", cursive;
+    font-size: clamp(30px, 5vw, 48px);
+    margin-bottom: 25px;
+    text-shadow: 0 0 15px rgba(181, 31, 41, .3);
+}
+
+/* =========================================
+   2. BACKGROUND VIDEO
+========================================= */
+
+#background-video {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -3;
+    filter: brightness(.22) grayscale(.45);
+}
+
+.background-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: -2;
+    pointer-events: none;
+    background:
+        linear-gradient(rgba(0,0,0,.55), rgba(0,0,0,.85)),
+        repeating-linear-gradient(
+            0deg,
+            transparent,
+            transparent 3px,
+            rgba(255,255,255,.025) 4px
+        );
+}
+
+/* =========================================
+   3. HEADER & NAVIGATION
+========================================= */
+
+header {
+    position: fixed;
+    z-index: 1000;
+    top: 0;
+    left: 0;
+    width: 100%;
+    min-height: 75px;
+    padding: 15px 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    background: rgba(5,5,5,.94);
+    border-bottom: 1px solid #292929;
+    backdrop-filter: blur(12px);
+}
+
+.logo {
+    font-family: "Special Elite", cursive;
+    font-size: 21px;
+    color: white;
+    white-space: nowrap;
+}
+
+.logo span {
+    color: var(--red-light);
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 17px;
+}
+
+.nav-links a {
+    color: #ccc;
+    text-decoration: none;
+    font-size: 11px;
+    transition: .25s;
+}
+
+.nav-links a:hover {
+    color: var(--red-light);
+}
+
+header button {
+    background: #171717;
+    color: white;
+    border: 1px solid #444;
+    padding: 9px 12px;
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 11px;
+}
+
+header button:hover {
+    border-color: var(--red-light);
+    color: var(--red-light);
+}
+
+.header-right {
+    color: #69c77b;
+    font-size: 10px;
+    white-space: nowrap;
+}
+
+.menu-btn {
+    display: none;
+}
+
+/* =========================================
+   4. HOME
+========================================= */
+
+#home {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    padding-top: 130px;
+}
+
+.home-content {
+    max-width: 850px;
+}
+
+.status {
+    color: #75c982;
+    letter-spacing: 2px;
+    font-size: 13px;
+    margin-bottom: 25px;
+}
+
+.home-content h1 {
+    font-family: "Special Elite", cursive;
+    font-size: clamp(35px, 6vw, 75px);
+    line-height: 1.2;
+    color: white;
+    margin-bottom: 20px;
+}
+
+.home-content h1 span:last-child {
+    color: var(--red-light);
+}
+
+.home-content h3 {
+    color: #ddd;
+    font-size: 20px;
+    margin-bottom: 18px;
+}
+
+.home-content p {
+    max-width: 700px;
+    margin-bottom: 30px;
+    line-height: 1.9;
+}
+
+.home-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 13px 22px;
+    color: white;
+    background: #971c25;
+    border: 1px solid var(--red-light);
+    text-decoration: none;
+    font-size: 12px;
+    transition: .25s;
+}
+
+.btn:hover {
+    background: #d12b37;
+    transform: translateY(-3px);
+}
+
+/* =========================================
+   5. FNAF 2 OFFICE
+========================================= */
+
+.office-description {
+    margin-bottom: 25px;
+}
+
+.office-container {
+    width: 100%;
+    max-width: 1250px;
+    margin: auto;
+    overflow: hidden;
+    background: #080808;
+    border: 2px solid #414141;
+    box-shadow: 0 0 35px rgba(0,0,0,.9);
+}
+
+.office-top {
+    display: flex;
+    justify-content: space-between;
+    padding: 12px 18px;
+    color: #bbb;
+    background: #171717;
+    border-bottom: 1px solid #555;
+    font-size: 12px;
+}
+
+.fnaf2-room {
+    position: relative;
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr;
+    min-height: 350px;
+    background: linear-gradient(90deg, #090909, #222 50%, #090909);
+    overflow: hidden;
+    isolation: isolate;
+}
+
+.fnaf2-room::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background:
+        repeating-linear-gradient(
+            90deg,
+            transparent 0 100px,
+            rgba(255,255,255,.035) 101px 103px
+        ),
+        linear-gradient(#111, #050505);
+}
+
+.fnaf2-vent {
+    position: relative;
+    z-index: 2;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    background: rgba(0,0,0,.4);
+    border: 1px solid #333;
+}
+
+.vent-label {
+    color: #aaa;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+.vent-opening {
+    position: relative;
+    width: 100%;
+    max-width: 210px;
+    height: 150px;
+    background: #020202;
+    border: 8px solid #555;
+    box-shadow: inset 0 0 30px black;
+}
+
+.vent-darkness {
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(#202020, #000 75%);
+}
+
+.vent-grill {
+    position: absolute;
+    inset: 0;
+    background: repeating-linear-gradient(
+        0deg,
+        transparent 0 18px,
+        rgba(150,150,150,.3) 19px 22px
+    );
+}
+
+.vent-status {
+    color: #6acb77;
+    font-size: 11px;
+}
+
+.fnaf2-vent button,
+.fnaf2-controls button,
+.music-box-panel button,
+.camera-panel button {
+    padding: 10px 13px;
+    color: #ddd;
+    background: #171717;
+    border: 1px solid #555;
+    font-family: inherit;
+    font-size: 11px;
+    cursor: pointer;
+    transition: .2s;
+}
+
+.fnaf2-vent button:hover,
+.fnaf2-controls button:hover,
+.music-box-panel button:hover,
+.camera-panel button:hover {
+    color: white;
+    border-color: var(--red-light);
+    background: #54151a;
+}
+
+.fnaf2-vent.closed .vent-opening {
+    background: #555;
+    border-color: var(--red);
+}
+
+.fnaf2-vent.closed .vent-darkness {
+    background: repeating-linear-gradient(
+        0deg,
+        #444 0 8px,
+        #171717 9px 14px
+    );
+}
+
+/* HALLWAY */
+
+.fnaf2-hallway {
+    position: relative;
+    min-width: 0;
+    background: #050505;
+    border-left: 3px solid #333;
+    border-right: 3px solid #333;
+    overflow: hidden;
+}
+
+.hallway-sign {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    padding: 12px;
+    color: #bbb;
+    font-size: 12px;
+    letter-spacing: 3px;
+}
+
+.hallway-background {
+    position: absolute;
+    inset: 40px 0 0;
+    background: radial-gradient(
+        ellipse at 50% 35%,
+        #343434 0%,
+        #111 35%,
+        #000 80%
+    );
+}
+
+.hallway-shadow {
+    position: absolute;
+    width: 100px;
+    height: 180px;
+    top: 25%;
+    left: 50%;
+    transform: translateX(-50%);
+    background: rgba(0,0,0,.8);
+    filter: blur(18px);
+}
+
+.hallway-floor {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    height: 25%;
+    background: linear-gradient(#171717, #030303);
+    border-top: 2px solid #292929;
+}
+
+.hallway-warning {
+    position: absolute;
+    top: 70px;
+    left: 0;
+    right: 0;
+    text-align: center;
+    color: var(--red-light);
+    font-size: 11px;
+    letter-spacing: 3px;
+    animation: warningBlink 1.5s infinite;
+}
+
+@keyframes warningBlink {
+    50% { opacity: .35; }
+}
+
+.vent-light.active {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background: rgba(255,230,140,.16);
+    box-shadow: inset 0 0 50px rgba(255,220,120,.2);
+}
+
+/* DESK */
+
+.fnaf2-desk {
+    position: relative;
+    min-height: 180px;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 20px;
+    background: linear-gradient(#292929, #111 55%, #080808);
+    border-top: 5px solid #555;
+}
+
+.desk-fan {
+    color: #999;
+    text-align: center;
+    font-size: 11px;
+}
+
+.fan-blades {
+    font-size: 55px;
+    color: #777;
+    animation: fanSpin 2s linear infinite;
+}
+
+@keyframes fanSpin {
+    to { transform: rotate(360deg); }
+}
+
+.desk-monitor {
+    width: min(420px, 55%);
+    min-height: 100px;
+    padding: 12px;
+    background: #020202;
+    border: 7px solid #444;
+    box-shadow: 0 0 20px black;
+}
+
+.monitor-header {
+    display: flex;
+    justify-content: space-between;
+    color: #999;
+    font-size: 10px;
+    border-bottom: 1px solid #333;
+    padding-bottom: 8px;
+}
+
+.monitor-header span {
+    color: #65c777;
+}
+
+.monitor-content {
+    padding-top: 12px;
+    text-align: center;
+}
+
+.monitor-content strong {
+    color: var(--red-light);
+    font-size: 13px;
+}
+
+.monitor-content p {
+    margin-top: 5px;
+    font-size: 10px;
+}
+
+.desk-items {
+    display: flex;
+    gap: 15px;
+    font-size: 25px;
+}
+
+.desk-name {
+    position: absolute;
+    bottom: 7px;
+    right: 15px;
+    color: #666;
+    font-size: 9px;
+    letter-spacing: 2px;
+}
+
+/* OFFICE CONTROLS */
+
+.fnaf2-controls {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    gap: 20px;
+    padding: 25px;
+    background: #101010;
+    border-top: 1px solid #333;
+}
+
+.control-group {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    min-width: 170px;
+}
+
+.control-group span {
+    color: var(--red-light);
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+/* MUSIC BOX */
+
+.music-box-panel {
+    padding: 20px;
+    background: #0c0c0c;
+    border-top: 1px solid #333;
+}
+
+.music-box-header {
+    display: flex;
+    justify-content: space-between;
+    color: #ccc;
+    font-size: 12px;
+    margin-bottom: 12px;
+}
+
+.music-box-meter {
+    height: 13px;
+    background: #292929;
+    border: 1px solid #555;
+    margin-bottom: 15px;
+    overflow: hidden;
+}
+
+.music-box-fill {
+    width: 0%;
+    height: 100%;
+    background: linear-gradient(90deg, #8d171f, #e34a4a);
+    transition: width .3s;
+}
+
+.office-status {
+    padding: 15px;
+    color: #72c77e;
+    background: #080808;
+    border-top: 1px solid #333;
+    font-size: 11px;
+}
+
+/* FLASHLIGHT & MASK */
+
+.fnaf2-room.flashlight-on .fnaf2-hallway {
+    background: radial-gradient(
+        ellipse,
+        #777 0%,
+        #292929 45%,
+        #050505 85%
+    );
+}
+
+.fnaf2-room.mask-active::after {
+    content: "FREDDY MASK ACTIVE";
+    position: absolute;
+    inset: 0;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #ffdddd;
+    background: rgba(70,0,0,.82);
+    font-size: clamp(20px, 4vw, 40px);
+    letter-spacing: 5px;
+}
+
+/* =========================================
+   6. CCTV SECURITY SYSTEM
+========================================= */
+
+.camera-panel {
+    width: 100%;
+    margin-top: 25px;
+    padding: 20px;
+    background: #111;
+    border-top: 1px solid #333;
+}
+
+.camera-toggle {
+    display: block;
+    width: 100%;
+    padding: 14px;
+    background: #101010;
+    border: 1px solid #555;
+    color: #ddd;
+    font-family: "Share Tech Mono", monospace;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.camera-toggle:hover {
+    background: #350000;
+    border-color: #b40000;
+    color: #fff;
+    box-shadow: 0 0 15px rgba(180,0,0,.35);
+}
+
+.camera-screen {
+    display: none;
+    margin-top: 15px;
+}
+
+.camera-screen.active {
+    display: block;
+    animation: cctvOpen .35s ease;
+}
+
+@keyframes cctvOpen {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* CCTV MONITOR */
+
+.cctv-monitor {
+    padding: 12px;
+    background: #080808;
+    border: 1px solid #484848;
+    box-shadow:
+        0 0 20px rgba(0,0,0,.8),
+        inset 0 0 15px rgba(0,0,0,.8);
+}
+
+.cctv-topbar,
+.cctv-bottom-info,
+.cctv-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    font-family: "Share Tech Mono", monospace;
+    font-size: 11px;
+    letter-spacing: 1px;
+}
+
+.cctv-topbar {
+    padding: 9px 5px 12px;
+    color: #aaa;
+}
+
+.cctv-live {
+    color: #ff4545;
+}
+
+.live-dot {
+    display: inline-block;
+    width: 7px;
+    height: 7px;
+    margin-right: 5px;
+    border-radius: 50%;
+    background: #ff2525;
+    box-shadow: 0 0 8px #ff2525;
+    animation: liveBlink 1s infinite;
+}
+
+@keyframes liveBlink {
+    50% { opacity: .25; }
+}
+
+/* CCTV FEED */
+
+.cctv-feed {
+    position: relative;
+    width: 100%;
+    min-height: 280px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 20px;
+    isolation: isolate;
+    background:
+        radial-gradient(
+            ellipse at center,
+            #263b2b 0%,
+            #101810 55%,
+            #030603 100%
+        );
+    border: 1px solid #52734d;
+    box-shadow:
+        0 0 15px rgba(70,255,90,.12),
+        inset 0 0 40px #000;
+    color: #b9e8b5;
+    font-family: "Share Tech Mono", monospace;
+}
+
+/* CCTV GRID */
+
+.cctv-feed::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    opacity: .25;
+    pointer-events: none;
+    background:
+        linear-gradient(
+            90deg,
+            transparent 49.8%,
+            #aaa 50%,
+            transparent 50.2%
+        ),
+        linear-gradient(
+            transparent 49.8%,
+            #aaa 50%,
+            transparent 50.2%
+        );
+    background-size: 80px 80px;
+}
+
+/* CCTV CONTENT */
+
+.cctv-feed-content {
+    position: relative;
+    z-index: 2;
+    margin: auto;
+    text-align: center;
+    text-shadow: 0 0 8px #fff;
+}
+
+.cctv-camera-number {
+    color: #ff4545;
+    font-size: 14px;
+    letter-spacing: 4px;
+    margin-bottom: 12px;
+}
+
+.cctv-camera-title {
+    font-size: clamp(22px, 4vw, 38px);
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 10px;
+}
+
+.cctv-camera-description {
+    color: #aaa;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.cctv-crosshair {
+    margin-top: 25px;
+    color: rgba(255,255,255,.5);
+    font-size: 30px;
+}
+
+/* SCANLINES */
+
+.cctv-scanlines {
+    position: absolute;
+    inset: 0;
+    z-index: 3;
+    pointer-events: none;
+    opacity: .8;
+    background: repeating-linear-gradient(
+        to bottom,
+        transparent 0px,
+        transparent 2px,
+        rgba(0,0,0,.45) 3px,
+        rgba(0,0,0,.45) 4px
+    );
+    animation: scanlineMove 8s linear infinite;
+}
+
+@keyframes scanlineMove {
+    from { background-position: 0 0; }
+    to { background-position: 0 100px; }
+}
+
+/* NOISE */
+
+.cctv-noise {
+    position: absolute;
+    inset: -50%;
+    z-index: 2;
+    pointer-events: none;
+    opacity: .15;
+    background-image:
+        repeating-radial-gradient(
+            circle at 20% 30%,
+            transparent 0,
+            rgba(255,255,255,.2) 1px,
+            transparent 2px,
+            transparent 4px
+        );
+    animation: cctvNoise .2s steps(2) infinite;
+}
+
+@keyframes cctvNoise {
+    0% { transform: translate(0,0); }
+    25% { transform: translate(-3%,2%); }
+    50% { transform: translate(2%,-3%); }
+    75% { transform: translate(3%,2%); }
+    100% { transform: translate(-2%,-2%); }
+}
+
+/* VIGNETTE */
+
+.cctv-vignette {
+    position: absolute;
+    inset: 0;
+    z-index: 4;
+    pointer-events: none;
+    background: radial-gradient(
+        ellipse at center,
+        transparent 35%,
+        rgba(0,0,0,.85) 100%
+    );
+}
+
+/* CCTV BOTTOM INFORMATION */
+
+.cctv-bottom-info {
+    position: relative;
+    z-index: 5;
+    color: #aaa;
+    font-size: 10px;
+}
+
+/* GLITCH EFFECT */
+
+.cctv-feed.glitching,
+.cctv-feed.glitch-active {
+    animation: cctvGlitch .35s steps(2);
+}
+
+@keyframes cctvGlitch {
+    0% {
+        transform: translate(0);
+        filter: brightness(1);
+    }
+    20% {
+        transform: translate(-4px,2px);
+        filter: brightness(1.8) contrast(1.5);
+    }
+    40% {
+        transform: translate(4px,-2px);
+        filter: hue-rotate(40deg);
+    }
+    60% {
+        transform: translate(-2px,1px);
+        filter: brightness(.5);
+    }
+    100% {
+        transform: translate(0);
+        filter: brightness(1);
+    }
+}
+
+.cctv-feed.glitch-active::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 6;
+    pointer-events: none;
+    background: rgba(255,0,0,.12);
+    mix-blend-mode: screen;
+    clip-path: inset(30% 0 45% 0);
+    animation: glitchSlice .2s steps(2) infinite;
+}
+
+@keyframes glitchSlice {
+    0% { transform: translateX(-7px); }
+    50% { transform: translateX(7px); }
+    100% { transform: translateX(-4px); }
+}
+
+/* GLITCH FLASH */
+
+.cctv-glitch-flash {
+    position: absolute;
+    inset: 0;
+    z-index: 7;
+    pointer-events: none;
+    opacity: 0;
+    background: rgba(255,255,255,.8);
+}
+
+.cctv-glitch-flash.active {
+    animation: glitchFlash .25s steps(2);
+}
+
+@keyframes glitchFlash {
+    0% { opacity: 0; }
+    30% { opacity: .5; }
+    60% { opacity: .1; }
+    100% { opacity: 0; }
+}
+
+/* CAMERA INFORMATION */
+
+.cctv-information {
+    padding: 12px;
+    margin-top: 10px;
+    background: #111;
+    border-left: 3px solid #a00000;
+}
+
+.cctv-info-label {
+    color: #ff4545;
+    font-family: "Share Tech Mono", monospace;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+.cctv-information p {
+    color: #ccc;
+    font-size: 13px;
+    margin: 7px 0 0;
+}
+
+/* CAMERA BUTTONS */
+
+.camera-buttons {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+    margin-top: 12px;
+}
+
+.camera-buttons button {
+    padding: 11px 6px;
+    background: #181818;
+    border: 1px solid #444;
+    color: #aaa;
+    font-family: "Share Tech Mono", monospace;
+    font-size: 12px;
+    cursor: pointer;
+    transition: .25s;
+}
+
+.camera-buttons button:hover,
+.camera-buttons button.active {
+    background: #570000;
+    border-color: #ff3333;
+    color: white;
+    box-shadow: 0 0 10px rgba(255,0,0,.25);
+}
+
+/* CCTV FOOTER */
+
+.cctv-footer {
+    padding: 12px 5px 2px;
+    margin-top: 10px;
+    border-top: 1px solid #333;
+    color: #666;
+    font-size: 9px;
+}
+
+/* =========================================
+   7. ABOUT
+========================================= */
+
+.about-grid {
+    display: grid;
+    grid-template-columns: minmax(230px,.8fr) 1.5fr;
+    gap: 45px;
+    align-items: center;
+}
+
+.profile-box {
+    padding: 25px;
+    text-align: center;
+    background: rgba(15,15,15,.92);
+    border: 1px solid #393939;
+    box-shadow: 0 0 20px rgba(0,0,0,.5);
+}
+
+.profile-photo {
+    width: 100%;
+    max-width: 260px;
+    height: 280px;
+    margin: auto auto 20px;
+    overflow: hidden;
+    border: 2px solid var(--red);
+    background: #171717;
+}
+
+.profile-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.profile-box p {
+    color: var(--red-light);
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.profile-box h3 {
+    margin: 10px 0;
+    font-size: 16px;
+}
+
+.profile-box small {
+    color: #777;
+}
+
+.about-text {
+    line-height: 1.9;
+}
+
+.info-grid {
+    display: grid;
+    grid-template-columns: repeat(2,minmax(0,1fr));
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.info {
+    padding: 15px;
+    background: rgba(20,20,20,.9);
+    border-left: 3px solid var(--red);
+}
+
+.info small {
+    display: block;
+    color: var(--red-light);
+    font-size: 10px;
+    margin-bottom: 5px;
+}
+
+.info strong {
+    font-size: 13px;
+    overflow-wrap: anywhere;
+}
+
+/* =========================================
+   8. SKILLS
+========================================= */
+
+.skills-grid,
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(3,minmax(0,1fr));
+    gap: 20px;
+}
+
+.skill-card,
+.project-card,
+.education-card {
+    background: rgba(17,17,17,.95);
+    border: 1px solid #333;
+    padding: 25px;
+    transition: .25s;
+}
+
+.skill-card:hover,
+.project-card:hover,
+.education-card:hover {
+    border-color: var(--red-light);
+    transform: translateY(-5px);
+}
+
+.skill-card h3,
+.project-info h3,
+.timeline-item h3,
+.education-card h3 {
+    color: white;
+    margin-bottom: 12px;
+}
+
+.skill-card p,
+.project-info p,
+.timeline-item p,
+.education-card p {
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.skill-bar {
+    height: 7px;
+    margin-top: 20px;
+    background: #333;
+}
+
+.skill-bar span {
+    display: block;
+    height: 100%;
+    background: var(--red-light);
+}
+
+/* =========================================
+   9. PROJECTS
+========================================= */
+
+.project-card {
+    padding: 0;
+    overflow: hidden;
+}
+
+.project-image {
+    min-height: 150px;
+    display: grid;
+    place-items: center;
+    background: linear-gradient(135deg,#292929,#090909);
+    font-size: 55px;
+    border-bottom: 1px solid #444;
+}
+
+.project-info {
+    padding: 22px;
+}
+
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 15px 0;
+}
+
+.tags span {
+    padding: 5px 9px;
+    color: #ddd;
+    background: #292929;
+    border: 1px solid #444;
+    font-size: 10px;
+}
+
+.project-link {
+    display: inline-block;
+    margin-top: 10px;
+    color: var(--red-light);
+    text-decoration: none;
+    font-size: 12px;
+}
+
+/* =========================================
+   10. EXPERIENCE
+========================================= */
+
+.timeline {
+    max-width: 850px;
+    margin-left: 10px;
+    padding-left: 30px;
+    border-left: 2px solid var(--red);
+}
+
+.timeline-item {
+    position: relative;
+    padding: 10px 25px 35px;
+    background: rgba(15,15,15,.85);
+    margin-bottom: 20px;
+}
+
+.timeline-item::before {
+    content: "";
+    position: absolute;
+    top: 15px;
+    left: -38px;
+    width: 13px;
+    height: 13px;
+    background: var(--red-light);
+    border-radius: 50%;
+    box-shadow: 0 0 12px var(--red);
+}
+
+.timeline-item small {
+    display: block;
+    color: var(--red-light);
+    margin-bottom: 10px;
+}
+
+/* =========================================
+   11. EDUCATION
+========================================= */
+
+.education-card {
+    max-width: 750px;
+}
+
+.education-card .line {
+    height: 1px;
+    background: #444;
+    margin: 20px 0;
+}
+
+/* =========================================
+   12. CONTACT
+========================================= */
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+}
+
+.contact-text {
+    max-width: 720px;
+    line-height: 1.9;
+    margin: 0 0 25px;
+}
+
+.contact-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.contact-links a {
+    padding: 12px 18px;
+    color: white;
+    background: #181818;
+    border: 1px solid #444;
+    text-decoration: none;
+    font-size: 12px;
+    transition: .25s;
+}
+
+.contact-links a:hover {
+    border-color: var(--red-light);
+    color: var(--red-light);
+}
+
+.contact-form {
+    max-width: 720px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 15px;
+    color: white;
+    background: #111;
+    border: 1px solid #444;
+    outline: none;
+    font-family: inherit;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    border-color: var(--red-light);
+}
+
+.contact-form textarea {
+    min-height: 150px;
+    resize: vertical;
+}
+
+.contact-form button {
+    padding: 14px;
+    color: white;
+    background: #991e27;
+    border: 1px solid var(--red-light);
+    cursor: pointer;
+    font-family: inherit;
+}
+
+.contact-form button:hover {
+    background: #c52c37;
+}
+
+/* =========================================
+   13. FOOTER
+========================================= */
+
+footer {
+    padding: 35px 15px;
+    text-align: center;
+    background: rgba(0,0,0,.95);
+    border-top: 1px solid #333;
+}
+
+footer p {
+    margin: 8px;
+    font-size: 11px;
+    letter-spacing: 1px;
+}
+
+/* =========================================
+   14. SETTINGS MENU
+========================================= */
+
+.settings-wrapper {
+    position: relative;
+    z-index: 9999;
+}
+
+.settings-btn {
+    width: 42px;
+    height: 42px;
+    background: rgba(15,15,15,.9);
+    border: 1px solid #666;
+    border-radius: 8px;
+    color: #fff;
+    font-size: 19px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.settings-btn:hover {
+    background: #700000;
+    border-color: #ff3333;
+}
+
+.settings-btn i {
+    transition: transform .4s;
+}
+
+.settings-btn.active i {
+    transform: rotate(90deg);
+}
+
+.settings-menu {
+    display: none;
+    position: absolute;
+    top: 52px;
+    right: 0;
+    width: 220px;
+    padding: 15px;
+    background: rgba(10,10,10,.97);
+    border: 1px solid #555;
+    border-radius: 8px;
+    box-shadow: 0 0 20px rgba(0,0,0,.8);
+}
+
+.settings-menu.show {
+    display: block;
+    animation: settingsAppear .2s ease;
+}
+
+.settings-menu h3 {
+    color: #aaa;
+    font-size: 12px;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.setting-option {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    width: 100%;
+    padding: 12px;
+    margin-top: 8px;
+    background: #1c1c1c;
+    border: 1px solid #444;
+    border-radius: 6px;
+    color: white;
+    text-align: left;
+    cursor: pointer;
+    transition: .2s;
+}
+
+.setting-option:hover {
+    background: #650000;
+    border-color: #ff3333;
+}
+
+@keyframes settingsAppear {
+    from {
+        opacity: 0;
+        transform: translateY(-8px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* =========================================
+   15. LIGHT MODE
+========================================= */
+
+body.light-mode {
+    --bg: #dedede;
+    --panel: #eee;
+    --panel2: #f5f5f5;
+    --text: #171717;
+    --muted: #555;
+    --border: #b8b8b8;
+    color: #171717;
+    background: #dedede;
+}
+
+body.light-mode #background-video {
+    filter: brightness(.62) grayscale(.15);
+}
+
+body.light-mode .background-overlay {
+    background:
+        linear-gradient(rgba(255,255,255,.72), rgba(220,220,220,.88)),
+        repeating-linear-gradient(
+            0deg,
+            transparent,
+            transparent 3px,
+            rgba(0,0,0,.025) 4px
+        );
+}
+
+body.light-mode header {
+    background: rgba(238,238,238,.96);
+    border-bottom-color: #b8b8b8;
+}
+
+body.light-mode .logo,
+body.light-mode .nav-links a,
+body.light-mode .settings-btn {
+    color: #171717;
+}
+
+body.light-mode .nav-links a:hover {
+    color: #a81922;
+}
+
+body.light-mode .settings-btn,
+body.light-mode .settings-menu,
+body.light-mode .setting-option {
+    background: #f1f1f1;
+    border-color: #aaa;
+    color: #171717;
+}
+
+body.light-mode .settings-menu h3,
+body.light-mode p {
+    color: #555;
+}
+
+body.light-mode .setting-option:hover {
+    background: #ddd;
+    color: #171717;
+    border-color: #a81922;
+}
+
+body.light-mode section {
+    color: #171717;
+}
+
+body.light-mode .section-title,
+body.light-mode .home-content h1,
+body.light-mode .home-content h3 {
+    color: #171717;
+}
+
+body.light-mode .skill-card,
+body.light-mode .project-card,
+body.light-mode .education-card,
+body.light-mode .profile-box,
+body.light-mode .info,
+body.light-mode .timeline-item {
+    background: rgba(240,240,240,.96);
+    color: #171717;
+}
+
+body.light-mode .skill-card h3,
+body.light-mode .project-info h3,
+body.light-mode .timeline-item h3,
+body.light-mode .education-card h3 {
+    color: #171717;
+}
+
+body.light-mode footer {
+    background: rgba(235,235,235,.97);
+    border-top-color: #bbb;
+}
+
+body.light-mode .office-container,
+body.light-mode .cctv-feed,
+body.light-mode .fnaf2-desk,
+body.light-mode .fnaf2-controls,
+body.light-mode .music-box-control {
+    background: #ececec;
+    border-color: #aaa;
+    color: #171717;
+}
+
+body.light-mode .office-top,
+body.light-mode .cctv-topbar,
+body.light-mode .cctv-footer {
+    background: #ddd;
+    color: #333;
+    border-color: #bbb;
+}
+
+body.light-mode .contact-form input,
+body.light-mode .contact-form textarea {
+    background: #f4f4f4;
+    color: #171717;
+    border-color: #aaa;
+}
+
+/* =========================================
+   16. RESPONSIVE TABLET
+========================================= */
+
+@media (max-width: 1050px) {
+    header {
+        flex-wrap: wrap;
+    }
+
+    .nav-links {
+        gap: 10px;
+    }
+
+    .nav-links a {
+        font-size: 10px;
+    }
+
+    .header-right {
+        display: none;
+    }
+}
+
+/* =========================================
+   17. RESPONSIVE MOBILE
+========================================= */
+
+@media (max-width: 760px) {
+    header {
+        min-height: 65px;
+        padding: 12px 5%;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        padding: 20px;
+        flex-direction: column;
+        align-items: stretch;
+        background: #090909;
+        border-bottom: 1px solid #444;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .nav-links a {
+        padding: 10px;
+        font-size: 13px;
+    }
+
+    .theme-toggle,
+    .language-toggle {
+        font-size: 9px;
+        padding: 7px;
+    }
+
+    section {
+        padding: 90px 6%;
+    }
+
+    .about-grid,
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .skills-grid,
+    .project-grid {
+        grid-template-columns: repeat(2,minmax(0,1fr));
+    }
+
+    .fnaf2-room {
+        grid-template-columns: 1fr 1.3fr 1fr;
+        min-height: 270px;
+    }
+
+    .fnaf2-vent {
+        padding: 8px 4px;
+    }
+
+    .vent-opening {
+        height: 90px;
+        border-width: 4px;
+    }
+
+    .fnaf2-vent button {
+        font-size: 9px;
+        padding: 7px 4px;
+    }
+
+    .fnaf2-desk {
+        flex-wrap: wrap;
+    }
+
+    .desk-monitor {
+        width: 65%;
+    }
+}
+
+/* =========================================
+   18. SMALL MOBILE
+========================================= */
+
+@media (max-width: 480px) {
+    .skills-grid,
+    .project-grid,
+    .info-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .home-content h1 {
+        font-size: 36px;
+    }
+
+    .office-top {
+        font-size: 9px;
+    }
+
+    .fnaf2-room {
+        min-height: 230px;
+    }
+
+    .vent-label {
+        font-size: 9px;
+    }
+
+    .vent-status {
+        font-size: 8px;
+    }
+
+    .desk-items {
+        font-size: 18px;
+    }
+}
+
+/* =========================================
+   19. CCTV MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+    .cctv-feed {
+        min-height: 220px;
+        padding: 12px;
+    }
+
+    .cctv-topbar {
+        font-size: 9px;
+    }
+
+    .camera-buttons {
+        grid-template-columns: repeat(2,1fr);
+    }
+
+    .cctv-bottom-info {
+        font-size: 8px;
+    }
+
+    .cctv-footer {
+        font-size: 8px;
+    }
+}
+
+/* =========================================
+   20. REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: .01ms !important;
+    }
+}
+
+
+/* =========================================
+   FIVE NIGHTS AT MY PORTFOLIO
+   AKZ ARCHIVE
+   CERTIFICATE DATABASE
+========================================= */
+
+/* PAGE */
+
+body.certificate-body {
+    margin: 0;
+    min-height: 100vh;
+    background: #080808;
+    color: #fff;
+    font-family: "Share Tech Mono", monospace;
+    overflow-x: hidden;
+}
+
+/* BACKGROUND EFFECT */
+
+.certificate-body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 0;
+
+    background:
+        linear-gradient(
+            rgba(0, 0, 0, .82),
+            rgba(0, 0, 0, .94)
+        ),
+        repeating-linear-gradient(
+            0deg,
+            transparent,
+            transparent 3px,
+            rgba(255, 255, 255, .025) 4px
+        );
+}
+
+/* MAIN CONTAINER */
+
+.certificate-page {
+    position: relative;
+    z-index: 1;
+    min-height: 100vh;
+    padding: 100px 8% 50px;
+    box-sizing: border-box;
+}
+
+/* HEADER */
+
+.certificate-header {
+    text-align: center;
+    margin-bottom: 55px;
+}
+
+.certificate-label {
+    color: #7dff7d;
+    font-size: 13px;
+    letter-spacing: 4px;
+    margin-bottom: 20px;
+}
+
+.certificate-header h1 {
+    font-family: "Orbitron", sans-serif;
+    font-size: clamp(25px, 5vw, 45px);
+    letter-spacing: 3px;
+    margin: 0;
+
+    text-shadow:
+        0 0 10px rgba(125, 255, 125, .5),
+        0 0 25px rgba(125, 255, 125, .2);
+}
+
+.certificate-header p {
+    color: #888;
+    font-size: 13px;
+    letter-spacing: 2px;
+    margin-top: 20px;
+}
+
+/* STATUS */
+
+.certificate-status {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+
+    margin-top: 25px;
+    color: #7dff7d;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.status-light {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #7dff7d;
+
+    box-shadow: 0 0 12px #7dff7d;
+
+    animation: statusBlink 1.5s infinite;
+}
+
+@keyframes statusBlink {
+    0%, 100% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: .25;
+    }
+}
+
+/* GRID */
+
+.certificate-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 30px;
+
+    max-width: 1100px;
+    margin: auto;
+}
+
+/* CARD */
+
+.certificate-card {
+    position: relative;
+
+    background: #101010;
+    border: 1px solid #303030;
+
+    padding: 22px;
+    overflow: hidden;
+
+    transition: .35s ease;
+}
+
+.certificate-card:hover {
+    transform: translateY(-7px);
+
+    border-color: #7dff7d;
+
+    box-shadow:
+        0 0 15px rgba(125, 255, 125, .12),
+        inset 0 0 15px rgba(125, 255, 125, .03);
+}
+
+/* CARD TOP LINE */
+
+.certificate-card::before {
+    content: "";
+
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 2px;
+
+    background: #7dff7d;
+
+    transform: scaleX(0);
+    transform-origin: left;
+
+    transition: .4s ease;
+}
+
+.certificate-card:hover::before {
+    transform: scaleX(1);
+}
+
+/* RECORD NUMBER */
+
+.certificate-number {
+    color: #777;
+    font-size: 11px;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+/* IMAGE */
+
+.certificate-image {
+    width: 100%;
+    aspect-ratio: 16 / 11;
+
+    background: #050505;
+    border: 1px solid #292929;
+
+    overflow: hidden;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.certificate-image img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: contain;
+
+    transition: transform .4s ease;
+}
+
+.certificate-card:hover .certificate-image img {
+    transform: scale(1.04);
+}
+
+/* TITLE */
+
+.certificate-card h2 {
+    font-family: "Orbitron", sans-serif;
+    font-size: 16px;
+    letter-spacing: 1px;
+
+    margin: 22px 0 18px;
+}
+
+/* BUTTON */
+
+.certificate-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+    padding: 12px 17px;
+
+    border: 1px solid #7dff7d;
+
+    color: #7dff7d;
+    text-decoration: none;
+
+    font-size: 12px;
+    letter-spacing: 1px;
+
+    transition: .3s ease;
+}
+
+.certificate-button:hover {
+    background: #7dff7d;
+    color: #000;
+
+    box-shadow: 0 0 15px rgba(125, 255, 125, .35);
+}
+
+/* BACK BUTTON */
+
+.certificate-back {
+    display: flex;
+    width: fit-content;
+
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+
+    margin: 55px auto 0;
+    padding: 13px 22px;
+
+    border: 1px solid #555;
+
+    color: #ccc;
+    text-decoration: none;
+
+    font-size: 12px;
+    letter-spacing: 1px;
+
+    transition: .3s ease;
+}
+
+.certificate-back:hover {
+    border-color: #7dff7d;
+    color: #7dff7d;
+}
+
+/* FOOTER */
+
+.certificate-footer {
+    text-align: center;
+
+    margin-top: 65px;
+    padding-top: 20px;
+
+    border-top: 1px solid #222;
+
+    color: #666;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.certificate-footer p {
+    margin: 7px 0;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 700px) {
+
+    .certificate-page {
+        padding: 90px 5% 40px;
+    }
+
+    .certificate-grid {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+
+    .certificate-header h1 {
+        letter-spacing: 1px;
+    }
+
+    .certificate-label {
+        letter-spacing: 2px;
+    }
+
+    .certificate-status {
+        font-size: 9px;
+    }
+}
+
+.education-card {
+    display: flex;
+    align-items: center;
+    gap: 1.25rem;
+}
+
+.education-logo {
+    width: 68px;
+    height: 68px;
+    object-fit: contain;
+    flex-shrink: 0;
+}

@@ -1,0 +1,848 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#090909">
+
+    <title>Five Nights at My Portfolio | Ahmad Khairul Azzam</title>
+
+    <link rel="stylesheet" href="./css/script.css?v=3">
+
+    <!-- GOOGLE FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Special+Elite&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+
+    <!-- FONT AWESOME -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+<!-- BACKGROUND VIDEO -->
+<video id="background-video" autoplay muted loop playsinline preload="auto">
+    <source src="./video/fnaf-background.mp4" type="video/mp4">
+    Browser kamu tidak mendukung video background.
+</video>
+
+<div class="background-overlay"></div>
+
+<!-- HEADER -->
+<header>
+
+    <div class="logo">
+        AKZ<span>.</span> ARCHIVE
+    </div>
+
+    <nav id="navigation" class="nav-links">
+        <a href="#home" data-i18n="navHome">HOME</a>
+        <a href="#office" data-i18n="navOffice">OFFICE</a>
+        <a href="#about" data-i18n="navAbout">ABOUT</a>
+        <a href="#skills" data-i18n="navSkills">SKILLS</a>
+        <a href="#projects" data-i18n="navProjects">PROJECTS</a>
+        <a href="#experience" data-i18n="navExperience">EXPERIENCE</a>
+        <a href="#education" data-i18n="navEducation">EDUCATION</a>
+
+        <!-- CERTIFICATE MENU -->
+        <a href="./sertifikat/index.html"
+           target="_blank"
+           rel="noopener noreferrer">
+            SERTIFIKAT
+        </a>
+
+        <a href="#contact" data-i18n="navContact">CONTACT</a>
+    </nav>
+
+    <!-- SETTINGS BUTTON -->
+    <div class="settings-wrapper">
+
+        <button
+            type="button"
+            id="settingsBtn"
+            class="settings-btn"
+            onclick="toggleSettings()"
+            aria-label="Settings"
+            aria-expanded="false">
+
+            <i class="fas fa-cog"></i>
+
+        </button>
+
+        <!-- SETTINGS MENU -->
+        <div class="settings-menu" id="settingsMenu">
+
+            <h3 data-i18n="settingsTitle">SYSTEM SETTINGS</h3>
+
+            <button
+                type="button"
+                class="setting-option"
+                id="themeToggle"
+                onclick="toggleTheme()">
+
+                <i class="fas fa-moon"></i>
+                <span data-i18n="themeSetting">GANTI TEMA</span>
+
+            </button>
+
+            <button
+                type="button"
+                class="setting-option"
+                onclick="toggleLanguage()">
+
+                <i class="fas fa-language"></i>
+                <span data-i18n="languageSetting">GANTI BAHASA</span>
+
+            </button>
+
+        </div>
+
+    </div>
+
+    <div class="header-right" data-i18n="systemOnline">
+        ● SYSTEM ONLINE
+    </div>
+
+    <button
+        type="button"
+        class="menu-btn"
+        onclick="toggleMenu()"
+        aria-expanded="false">
+
+        MENU
+
+    </button>
+
+</header>
+
+<!-- HOME -->
+<section id="home">
+
+    <div class="home-content">
+
+        <div class="status" data-i18n="nightShift">
+            ● NIGHT SHIFT ACTIVE
+        </div>
+
+        <h1>
+            <span data-i18n="hello">HALO,</span><br>
+            <span data-i18n="im">SAYA</span>
+            <span>AHMAD KHAIRUL AZZAM</span>
+        </h1>
+
+        <h3 data-i18n="homeRole">
+            Web Developer | Siswa PPLG
+        </h3>
+
+        <p data-i18n="homeDescription">
+            Selamat datang di arsip pribadi saya.
+            Saya adalah siswa PPLG yang tertarik pada dunia
+            teknologi, pengembangan website, dan game development.
+            Mari jelajahi perjalanan dan karya saya.
+        </p>
+
+        <div class="home-buttons">
+
+            <a href="#projects" class="btn" data-i18n="exploreProjects">
+                JELAJAHI PROYEK
+            </a>
+
+            <a href="#contact" class="btn" data-i18n="contactMe">
+                HUBUNGI SAYA
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- SECURITY OFFICE - FNAF 2 -->
+<section id="office">
+
+    <div class="section-label" data-i18n="officeLabel">
+        SHIFT MALAM // RUANG KEAMANAN
+    </div>
+
+    <h2 class="section-title" data-i18n="officeTitle">
+        KANTOR KEAMANAN
+    </h2>
+
+    <p class="office-description" data-i18n="officeDescription">
+        Selamat datang di ruang keamanan.
+        Periksa sistem dan jelajahi informasi portofolio.
+    </p>
+
+    <div class="office-container fnaf2-office">
+
+        <div class="office-top">
+            <span>● FAZBEAR ENTERTAINMENT // SECURITY</span>
+            <span id="clock">12:00:00</span>
+        </div>
+
+        <div class="fnaf2-room">
+
+            <!-- LEFT VENT -->
+            <div class="fnaf2-vent vent-left">
+
+                <div class="vent-label">LEFT VENT</div>
+
+                <div class="vent-opening">
+                    <div class="vent-darkness"></div>
+                    <div class="vent-grill"></div>
+                </div>
+
+                <div class="vent-status" id="leftDoorStatus">
+                    ● VENT CLEAR
+                </div>
+
+                <button type="button" id="leftDoorBtn" onclick="toggleDoor('left')">
+                    CHECK LEFT VENT
+                </button>
+
+                <div class="vent-light" id="leftLight"></div>
+
+            </div>
+
+            <!-- CENTRAL HALLWAY -->
+            <div class="fnaf2-hallway">
+
+                <div class="hallway-sign">MAIN HALLWAY</div>
+
+                <div class="hallway-background">
+                    <div class="hallway-shadow"></div>
+                    <div class="hallway-floor"></div>
+                </div>
+
+                <div class="hallway-warning">
+                    <span>●</span> MOTION DETECTED
+                </div>
+
+            </div>
+
+            <!-- RIGHT VENT -->
+            <div class="fnaf2-vent vent-right">
+
+                <div class="vent-label">RIGHT VENT</div>
+
+                <div class="vent-opening">
+                    <div class="vent-darkness"></div>
+                    <div class="vent-grill"></div>
+                </div>
+
+                <div class="vent-status" id="rightDoorStatus">
+                    ● VENT CLEAR
+                </div>
+
+                <button type="button" id="rightDoorBtn" onclick="toggleDoor('right')">
+                    CHECK RIGHT VENT
+                </button>
+
+                <div class="vent-light" id="rightLight"></div>
+
+            </div>
+
+        </div>
+
+        <!-- SECURITY DESK -->
+        <div class="fnaf2-desk">
+
+            <div class="desk-fan">
+                <div class="fan-blades">✣</div>
+                <span>DESK FAN</span>
+            </div>
+
+            <div class="desk-monitor">
+
+                <div class="monitor-header">
+                    FAZBEAR SECURITY SYSTEM
+                    <span>● LIVE</span>
+                </div>
+
+                <div class="monitor-content">
+                    <strong id="monitorTitle">SYSTEM OFFLINE</strong>
+                    <p id="monitorMessage">PRESS BUTTON TO START SYSTEM</p>
+                </div>
+
+            </div>
+
+            <div class="desk-items">
+                <div class="desk-paper">📄</div>
+                <div class="desk-cup">☕</div>
+                <div class="desk-decoration">★</div>
+            </div>
+
+            <div class="desk-name">FAZBEAR ENTERTAINMENT</div>
+
+        </div>
+
+        <!-- CONTROL PANEL -->
+        <div class="fnaf2-controls">
+
+            <div class="control-group">
+
+                <span>VENT LIGHTS</span>
+
+                <button type="button" onclick="toggleOfficeLight('left')" id="leftLightBtn" aria-pressed="false">
+                    LEFT VENT LIGHT
+                </button>
+
+                <button type="button" onclick="toggleOfficeLight('right')" id="rightLightBtn" aria-pressed="false">
+                    RIGHT VENT LIGHT
+                </button>
+
+            </div>
+
+            <div class="control-group">
+
+                <span>SECURITY SYSTEM</span>
+
+                <button type="button" onclick="toggleMonitor()" id="monitorBtn" aria-pressed="false">
+                    ACTIVATE MONITOR
+                </button>
+
+                <button type="button" onclick="toggleFlashlight()" id="flashlightBtn" aria-pressed="false">
+                    🔦 FLASHLIGHT
+                </button>
+
+            </div>
+
+            <div class="control-group">
+
+                <span>DEFENSE SYSTEM</span>
+
+                <button type="button" onclick="toggleMask()" id="maskBtn" aria-pressed="false">
+                    🎭 FREDDY MASK
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- MUSIC BOX -->
+        <div class="music-box-panel">
+
+            <div class="music-box-header">
+                <span>♫ MUSIC BOX SYSTEM</span>
+                <span id="musicBoxStatus">STABLE</span>
+            </div>
+
+            <div class="music-box-meter">
+                <div class="music-box-fill" id="musicBoxFill"></div>
+            </div>
+
+            <button type="button" onclick="windMusicBox()" id="musicBoxBtn">
+                WIND MUSIC BOX
+            </button>
+
+        </div>
+
+        <!-- CCTV SYSTEM -->
+        <div class="camera-panel">
+
+            <button
+                type="button"
+                class="camera-toggle"
+                onclick="toggleCamera()"
+                aria-expanded="false"
+                aria-controls="cameraScreen"
+                data-i18n="cameraToggle">
+                📹 CCTV SYSTEM
+            </button>
+
+            <div class="camera-screen" id="cameraScreen">
+
+                <!-- CCTV MONITOR -->
+                <div class="cctv-monitor">
+
+                    <div class="cctv-topbar">
+                        <span class="cctv-live">
+                            <span class="live-dot"></span> LIVE FEED
+                        </span>
+                        <span class="cctv-system">FAZBEAR SECURITY NETWORK</span>
+                        <span id="cctvTime">00:00:00</span>
+                    </div>
+
+                    <!-- CAMERA DISPLAY -->
+                    <div class="cctv-feed" id="cctvFeed">
+
+                        <div class="cctv-noise"></div>
+                        <div class="cctv-scanlines"></div>
+                        <div class="cctv-vignette"></div>
+
+                        <div class="cctv-feed-content">
+
+                            <div class="cctv-camera-number" id="cctvCameraNumber">
+                                CAM 01
+                            </div>
+
+                            <div class="cctv-camera-title" id="cctvCameraTitle">
+                                ABOUT ME
+                            </div>
+
+                            <div class="cctv-camera-description" id="cctvCameraDescription">
+                                EMPLOYEE PROFILE DATABASE
+                            </div>
+
+                            <div class="cctv-crosshair">+</div>
+
+                        </div>
+
+                        <div class="cctv-bottom-info">
+                            <span id="cctvCameraLocation">LOCATION: EMPLOYEE ARCHIVE</span>
+                            <span id="cctvSignal">SIGNAL: 100%</span>
+                        </div>
+
+                        <div class="cctv-glitch-flash" id="cctvGlitchFlash"></div>
+
+                    </div>
+
+                    <!-- CAMERA INFORMATION -->
+                    <div class="cctv-information">
+                        <span class="cctv-info-label">CAMERA DATA</span>
+                        <p id="cameraInfo" aria-live="polite">
+                            SELECT CAMERA TO VIEW DATA
+                        </p>
+                    </div>
+
+                    <!-- CAMERA BUTTONS -->
+                    <div class="camera-buttons">
+
+                        <button type="button" onclick="changeCamera('CAM 01 - ABOUT ME')">
+                            CAM 01
+                        </button>
+
+                        <button type="button" onclick="changeCamera('CAM 02 - SKILLS')">
+                            CAM 02
+                        </button>
+
+                        <button type="button" onclick="changeCamera('CAM 03 - PROJECTS')">
+                            CAM 03
+                        </button>
+
+                        <button type="button" onclick="changeCamera('CAM 04 - EXPERIENCE')">
+                            CAM 04
+                        </button>
+
+                        <button type="button" onclick="changeCamera('CAM 05 - EDUCATION')">
+                            CAM 05
+                        </button>
+
+                        <button type="button" onclick="changeCamera('CAM 06 - CONTACT')">
+                            CAM 06
+                        </button>
+
+                    </div>
+
+                    <div class="cctv-footer">
+                        <span>AKZ ARCHIVE SECURITY SYSTEM</span>
+                        <span>CAMERAS: 06 // CONNECTION: ACTIVE</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+
+    <div class="section-label">EMPLOYEE RECORD // 001</div>
+
+    <h2 class="section-title" data-i18n="aboutTitle">ABOUT ME</h2>
+
+    <div class="about-grid">
+
+        <div class="profile-box">
+
+            <div class="profile-photo">
+                <img src="Profile.png" alt="Foto Profil Ahmad Khairul Azzam">
+            </div>
+
+            <p data-i18n="employeeProfile">EMPLOYEE PROFILE</p>
+            <h3>AHMAD KHAIRUL AZZAM</h3>
+            <small>ID: AKZ-001</small>
+
+        </div>
+
+        <div>
+
+            <div class="about-text">
+
+                <p data-i18n="aboutParagraph1">
+                    Halo! Saya Ahmad Khairul Azzam.
+                    Saya merupakan siswa jurusan Pengembangan
+                    Perangkat Lunak dan Gim (PPLG).
+                </p>
+
+                <br>
+
+                <p data-i18n="aboutParagraph2">
+                    Saya memiliki ketertarikan dalam pembuatan
+                    website, pemrograman, desain antarmuka,
+                    dan pengembangan game. Saya terus belajar
+                    untuk mengembangkan kemampuan dan membuat
+                    karya digital yang bermanfaat.
+                </p>
+
+            </div>
+
+            <div class="info-grid">
+
+                <div class="info">
+                    <small data-i18n="nameLabel">NAME</small>
+                    <strong>Ahmad Khairul Azzam</strong>
+                </div>
+
+                <div class="info">
+                    <small data-i18n="educationLabel">EDUCATION</small>
+                    <strong>SMK - PPLG</strong>
+                </div>
+
+                <div class="info">
+                    <small data-i18n="interestLabel">INTEREST</small>
+                    <strong>FullStack Developer</strong>
+                </div>
+
+                <div class="info">
+                    <small data-i18n="locationLabel">LOCATION</small>
+                    <strong>Handil Bhakti, Kalimantan Selatan</strong>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+
+    <div class="section-label">SYSTEM DATABASE // 002</div>
+    <h2 class="section-title" data-i18n="skillsTitle">MY SKILLS</h2>
+
+    <div class="skills-grid">
+
+        <div class="skill-card">
+            <h3>HTML</h3>
+            <p data-i18n="skillHtml">Struktur dan elemen website.</p>
+            <div class="skill-bar"><span style="width:70%"></span></div>
+        </div>
+
+        <div class="skill-card">
+            <h3>CSS</h3>
+            <p data-i18n="skillCss">Desain dan tampilan website.</p>
+            <div class="skill-bar"><span style="width:60%"></span></div>
+        </div>
+
+        <div class="skill-card">
+            <h3>JavaScript</h3>
+            <p data-i18n="skillJs">Interaksi dan logika website.</p>
+            <div class="skill-bar"><span style="width:40%"></span></div>
+        </div>
+
+        <div class="skill-card">
+            <h3>Python</h3>
+            <p data-i18n="skillPython">Dasar pemrograman dan algoritma.</p>
+            <div class="skill-bar"><span style="width:35%"></span></div>
+        </div>
+
+        <div class="skill-card">
+            <h3>Git & GitHub</h3>
+            <p data-i18n="skillGit">Version control dan repository.</p>
+            <div class="skill-bar"><span style="width:50%"></span></div>
+        </div>
+
+        <div class="skill-card">
+            <h3>Teamwork</h3>
+            <p data-i18n="skillTeam">Kolaborasi dan komunikasi.</p>
+            <div class="skill-bar"><span style="width:65%"></span></div>
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- PROJECTS -->
+<section id="projects">
+
+    <div class="section-label">ARCHIVED PROJECTS // 003</div>
+
+    <h2 class="section-title" data-i18n="projectsTitle">
+        MY PROJECTS
+    </h2>
+
+    <div class="project-grid">
+
+        <!-- GAME PROJECT 01 -->
+        <div class="project-card">
+
+            <div class="project-image">🎮</div>
+
+            <div class="project-info">
+
+                <h3>Game Project 01</h3>
+
+                <p>
+                    Proyek game interaktif pertama yang saya buat
+                    menggunakan Scratch.
+                </p>
+
+                <div class="tags">
+                    <span>SCRATCH</span>
+                    <span>GAME</span>
+                </div>
+
+                <a href="./css/game/project-apa-cona.html"
+                   class="project-link"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    PLAY GAME 01 →
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- GAME PROJECT 02 -->
+        <div class="project-card">
+
+            <div class="project-image">🕹️</div>
+
+            <div class="project-info">
+
+                <h3>Game Project 02</h3>
+
+                <p>
+                    Proyek game kedua yang dikembangkan
+                    sebagai bagian dari tugas GDD.
+                </p>
+
+                <div class="tags">
+                    <span>SCRATCH</span>
+                    <span>GDD</span>
+                </div>
+
+                <a href="./css/game/tugas-gdd.html"
+                   class="project-link"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    PLAY GAME 02 →
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- WEB PORTFOLIO -->
+        <div class="project-card">
+
+            <div class="project-image">💻</div>
+
+            <div class="project-info">
+
+                <h3 data-i18n="projectPortfolioTitle">
+                    Web Portfolio
+                </h3>
+
+                <p data-i18n="projectPortfolioDescription">
+                    Website portofolio pribadi dengan desain
+                    responsif dan interaktif.
+                </p>
+
+                <div class="tags">
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>JS</span>
+                </div>
+
+                <a href="./index.html"
+                   class="project-link">
+                    VIEW PORTFOLIO →
+                </a>
+
+            </div>
+
+        </div>
+    </div>
+
+</section>
+
+
+<!-- EXPERIENCE -->
+<section id="experience">
+
+    <div class="section-label">EMPLOYEE HISTORY // 004</div>
+    <h2 class="section-title" data-i18n="experienceTitle">EXPERIENCE</h2>
+
+    <div class="timeline">
+
+        <div class="timeline-item">
+
+            <small>2026 - PRESENT</small>
+
+            <h3 data-i18n="experienceStudentTitle">Student - PPLG</h3>
+
+            <p data-i18n="experienceStudentDescription">
+                Mempelajari dasar pengembangan perangkat lunak,
+                pemrograman, algoritma, dan pembuatan website.
+            </p>
+
+        </div>
+
+        <div class="timeline-item">
+
+            <small data-i18n="projectExperience">PROJECT EXPERIENCE</small>
+
+            <h3 data-i18n="experienceWebTitle">Personal Web Development</h3>
+
+            <p data-i18n="experienceWebDescription">
+                Membangun beberapa proyek website untuk
+                mengembangkan kemampuan pemrograman.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- EDUCATION -->
+<section class="section education-section" id="education">
+
+    <p class="eyebrow">05 / EDUCATION</p>
+
+    <h2>Pendidikan & Sertifikat</h2>
+
+    <div class="education-list">
+
+        <!-- SD -->
+        <div class="education-card">
+            <img src="./img/kc1.png" alt="Logo SDN Kuin Cerucuk 1" class="education-logo">
+            <div>
+                <span class="education-year">2017 - 2023</span>
+                <h3>SDN Kuin Cerucuk 1</h3>
+                <p>Banjarmasin, Kalimantan Selatan</p>
+            </div>
+        </div>
+
+        <!-- MTS -->
+        <div class="education-card">
+            <img src="./img/inayah.png" alt="Logo MTs Inayatuththalibin Banjarmasin" class="education-logo">
+            <div>
+                <span class="education-year">2023 - 2026</span>
+                <h3>MTs Inayatuththalibin Banjarmasin</h3>
+                <p>Banjarmasin, Kalimantan Selatan</p>
+            </div>
+        </div>
+
+        <!-- SMK -->
+        <div class="education-card">
+            <img src="./img/skenda.png" alt="Logo SMK Negeri 2 Banjarmasin" class="education-logo">
+            <div>
+                <span class="education-year">2026 - Sekarang</span>
+                <h3>SMK Negeri 2 Banjarmasin</h3>
+                <p>Pengembangan Perangkat Lunak dan Gim (PPLG)</p>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+
+    <div class="section-label">COMMUNICATION TERMINAL // 006</div>
+
+    <h2 class="section-title" data-i18n="contactTitle">
+        CONTACT ME
+    </h2>
+
+    <div class="contact-grid">
+
+        <div>
+            <p class="contact-text" data-i18n="contactDescription">
+                Punya pertanyaan, ide proyek, atau ingin berkolaborasi?
+                Silakan hubungi saya melalui kontak berikut.
+            </p>
+
+            <div class="contact-links">
+                <a
+                    href="mailto:azzamkhairul810@gmail.com"
+                    class="contact-link">
+                    <i class="fas fa-envelope"></i>
+                    azzamkhairul810@gmail.com
+                </a>
+
+                <a
+                    href="https://github.com/azzamkhairul-creator"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="contact-link">
+                    <i class="fab fa-github"></i>
+                    @azzamkhairul-creator
+                </a>
+            </div>
+        </div>
+
+        <form
+            class="contact-form"
+            action="https://formspree.io/f/mzerqkwz"
+            method="POST">
+
+            <input
+                type="text"
+                name="name"
+                placeholder="Your Name"
+                data-i18n-placeholder="formName"
+                autocomplete="name"
+                required>
+
+            <textarea
+                name="message"
+                placeholder="Your Message..."
+                data-i18n-placeholder="formMessage"
+                required></textarea>
+
+            <button type="submit" data-i18n="sendMessage">
+                SEND MESSAGE →
+            </button>
+
+        </form>
+
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+
+    <p>FIVE NIGHTS AT MY PORTFOLIO</p>
+    <p>DESIGNED & DEVELOPED BY AHMAD KHAIRUL AZZAM</p>
+    <p>© 2026 AKZ. ALL RIGHTS RESERVED.</p>
+
+    <p data-i18n="footerThanks">
+        THANK YOU FOR SURVIVING THE NIGHT.
+    </p>
+
+</footer>
+
+<!-- JAVASCRIPT -->
+<script src="./js/script.js"></script>
+
+</body>
+</html>
