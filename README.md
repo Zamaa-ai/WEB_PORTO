@@ -8,7 +8,11 @@ Website ini merupakan portofolio pribadi yang saya buat menggunakan HTML, CSS, d
 
 ## 🛠️ Built With
 
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=html,css,js](https://skillicons.dev/icons?i=html,css,js)" /> \</p>
+<p align="left">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+</p>
 
 - **HTML5** — Struktur halaman website.
 - **CSS3** — Tampilan, animasi, dan efek visual.
@@ -42,8 +46,8 @@ Thanks for stopping by!
 
 ---
 
-\<p align="center">
-&#x20; \<b>AKZ ARCHIVE © 2026\</b>
-&#x20; \<br>
-&#x20; \<i>Stay alert. Something is watching.\</i>
-\</p>
+<p align="center">
+  <b>AKZ ARCHIVE © 2026</b>
+  <br>
+  <i>Stay alert. Something is watching.</i>
+</p>
