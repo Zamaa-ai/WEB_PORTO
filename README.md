@@ -1,103 +1,49 @@
-# 🎮 FIVE NIGHTS AT MY PORTFOLIO
-### AKZ ARCHIVE — Ahmad Khairul Azzam
+# 🎮 Five Nights at My Portfolio
 
-<p align="center">
-  <img src="https://img.shields.io/badge/STATUS-ACTIVE-00ff99?style=for-the-badge">
-  <img src="https://img.shields.io/badge/HTML-5-orange?style=for-the-badge&logo=html5">
-  <img src="https://img.shields.io/badge/CSS-3-blue?style=for-the-badge&logo=css3">
-  <img src="https://img.shields.io/badge/JavaScript-ES6-yellow?style=for-the-badge&logo=javascript">
-</p>
+**AKZ ARCHIVE — Ahmad Khairul Azzam**
 
-## 📌 About The Project
+Welcome to my portfolio repository!
 
-**Five Nights at My Portfolio** adalah website portofolio pribadi yang menggabungkan konsep personal portfolio dengan atmosfer horror terinspirasi dari game Five Nights at Freddy's.
+Website ini merupakan portofolio pribadi yang saya buat menggunakan HTML, CSS, dan JavaScript. Saya mencoba membuat tampilan yang sedikit berbeda dengan mengambil inspirasi dari suasana Five Nights at Freddy's.
 
-Website ini dibuat sebagai tempat untuk memperkenalkan diri, menampilkan kemampuan, pendidikan, pengalaman, sertifikat, serta berbagai proyek yang telah saya kerjakan.
+## 🛠️ Built With
 
-Dengan desain dark theme, efek CCTV, glitch, dan animasi interaktif, website ini menghadirkan pengalaman portofolio yang berbeda dari biasanya.
+\<p align="left">   \<img src="[https://skillicons.dev/icons?i=html,css,js](https://skillicons.dev/icons?i=html,css,js)" /> \</p>
 
-## ✨ Features
+- **HTML5** — Struktur halaman website.
+- **CSS3** — Tampilan, animasi, dan efek visual.
+- **JavaScript** — Fitur dan interaksi website.
 
-- 🏠 **Home** — Halaman utama portofolio.
-- 👤 **About Me** — Informasi tentang diri saya.
-- 🎓 **Education** — Riwayat pendidikan.
-- 💻 **Skills** — Daftar kemampuan dan teknologi.
-- 🚀 **Projects** — Kumpulan proyek yang telah dibuat.
-- 📜 **Certificates** — Dokumentasi sertifikat.
-- 🎮 **Scratch Games** — Integrasi game yang dibuat menggunakan Scratch.
-- 📹 **CCTV Effect** — Tampilan kamera keamanan dengan nuansa horror.
-- ⚡ **Glitch Effect** — Efek visual bergaya digital horror.
-- 🌐 **Language Translation** — Dukungan bahasa Indonesia dan Inggris.
+## ✨ What's Inside?
 
-## 🛠️ Technologies Used
+- Personal Profile
+- Education
+- Skills
+- Projects
+- Certificates
+- Scratch Games
+- CCTV Effects
+- Glitch & Scanline Effects
+- Indonesian & English Language
 
-| Technology | Usage |
-|---|---|
-| HTML5 | Struktur website |
-| CSS3 | Styling dan animasi |
-| JavaScript | Interaksi dan fitur website |
-| Git & GitHub | Version control dan hosting |
+## 👨‍💻 About Me
 
-## 📂 Project Structure
+Hi! I'm **Ahmad Khairul Azzam**.
 
-```text
-FIVE-NIGHTS-AT-MY-PORTFOLIO/
-│
-├── index.html
-│
-├── css/
-│   └── script.css
-│
-├── js/
-│   └── script.js
-│
-├── sertifikat/
-│   ├── porto1.jpeg
-│   ├── porto2.jpeg
-│   ├── porto3.jpeg
-│   └── porto4.jpeg
-│
-└── game/
-    └── scratch/
-```
-
-## 🎨 Design Concept
-
-Website ini menggunakan konsep:
-
-- Dark Horror Theme
-- Security Camera Interface
-- Glitch Animation
-- Scanline Effects
-- Interactive UI
-- Modern Portfolio Layout
-
-## 👨‍💻 Developer
-
-**Ahmad Khairul Azzam**
-
-- Student of SMKN 2 Banjarmasin
+- Student at SMKN 2 Banjarmasin
 - Major: Pengembangan Perangkat Lunak dan Gim (PPLG)
-- Interested in Web Development and Game Development
+- Interested in programming, web development, and game development.
 
-## 📌 Future Development
+## 🚧 Development
 
-- [ ] Menambahkan lebih banyak proyek.
-- [ ] Mengembangkan fitur interaktif.
-- [ ] Mengoptimalkan tampilan mobile.
-- [ ] Menambahkan animasi baru.
-- [ ] Mengembangkan pengalaman CCTV.
+Project ini masih terus saya kembangkan. Beberapa fitur mungkin akan berubah atau bertambah seiring waktu.
 
-## 📄 License
-
-This project is created for personal portfolio and educational purposes.
+Thanks for stopping by!
 
 ---
 
-<p align="center">
-  <b>WELCOME TO AKZ ARCHIVE</b>
-  <br>
-  <i>Stay alert. Something is watching.</i>
-  <br><br>
-  © 2026 Ahmad Khairul Azzam
-</p>
+\<p align="center">
+&#x20; \<b>AKZ ARCHIVE © 2026\</b>
+&#x20; \<br>
+&#x20; \<i>Stay alert. Something is watching.\</i>
+\</p>
