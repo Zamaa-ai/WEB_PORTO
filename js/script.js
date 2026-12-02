@@ -694,6 +694,7 @@ const cameras = {
             id: "ARSIP KARYAWAN",
             en: "EMPLOYEE ARCHIVE"
         },
+        sectionId: "about",
         infoKey: "cameraAbout"
     },
 
@@ -711,6 +712,7 @@ const cameras = {
             id: "RUANG DATA KEAHLIAN",
             en: "SKILLS DATABASE ROOM"
         },
+        sectionId: "skills",
         infoKey: "cameraSkills"
     },
 
@@ -728,6 +730,7 @@ const cameras = {
             id: "ARSIP PROYEK",
             en: "PROJECT ARCHIVE"
         },
+        sectionId: "projects",
         infoKey: "cameraProjects"
     },
 
@@ -745,6 +748,7 @@ const cameras = {
             id: "RUANG RIWAYAT",
             en: "EXPERIENCE ROOM"
         },
+        sectionId: "experience",
         infoKey: "cameraExperience"
     },
 
@@ -762,6 +766,7 @@ const cameras = {
             id: "ARSIP PENDIDIKAN",
             en: "EDUCATION ARCHIVE"
         },
+        sectionId: "education",
         infoKey: "cameraEducation"
     },
 
@@ -779,6 +784,7 @@ const cameras = {
             id: "TERMINAL KONTAK",
             en: "CONTACT TERMINAL"
         },
+        sectionId: "contact",
         infoKey: "cameraContact"
     }
 };
@@ -858,6 +864,9 @@ function changeCamera(cameraName) {
     initializeCCTV();
     updateCameraDisplay();
     renderCameraInfo();
+
+    document.getElementById(cameras[cameraName].sectionId)
+        ?.scrollIntoView({ behavior: "smooth", block: "start" });
 
     // Tandai tombol kamera yang dipilih
     document.querySelectorAll(".camera-buttons button")
@@ -1120,16 +1129,35 @@ function applyTheme(theme) {
 ========================================= */
 
 function initializeScrollReveal() {
-    const elements =
-        document.querySelectorAll(".reveal");
+    const elements = document.querySelectorAll(
+        "section > .section-label, section > .section-title, " +
+        ".office-description, .about-grid, .skill-card, " +
+        ".project-card, .timeline-item, .education-card, .contact-grid"
+    );
 
-    if (!("IntersectionObserver" in window)) {
+    document
+        .querySelectorAll(".skill-card, .project-card, .timeline-item, .education-card")
+        .forEach((element, index) => {
+            element.style.setProperty(
+                "--reveal-delay",
+                `${(index % 4) * 90}ms`
+            );
+        });
+
+    if (
+        window.matchMedia("(prefers-reduced-motion: reduce)").matches ||
+        !("IntersectionObserver" in window)
+    ) {
         elements.forEach(element => {
-            element.classList.add("active");
+            element.classList.add("reveal", "active");
         });
 
         return;
     }
+
+    elements.forEach(element => {
+        element.classList.add("reveal");
+    });
 
     const observer = new IntersectionObserver(entries => {
         entries.forEach(entry => {
@@ -1139,12 +1167,42 @@ function initializeScrollReveal() {
             }
         });
     }, {
-        threshold: 0.15
+        threshold: 0.12,
+        rootMargin: "0px 0px -40px 0px"
     });
 
     elements.forEach(element => {
         observer.observe(element);
     });
+}
+
+function initializeScrollProgress() {
+    const progressBar = document.getElementById("scrollProgress");
+    if (!progressBar) return;
+
+    let updateScheduled = false;
+
+    const updateProgress = () => {
+        if (updateScheduled) return;
+
+        updateScheduled = true;
+        requestAnimationFrame(() => {
+            const scrollableHeight =
+                document.documentElement.scrollHeight - window.innerHeight;
+            const progress =
+                scrollableHeight > 0
+                    ? window.scrollY / scrollableHeight
+                    : 0;
+
+            progressBar.style.transform =
+                `scaleX(${Math.min(1, Math.max(0, progress))})`;
+            updateScheduled = false;
+        });
+    };
+
+    window.addEventListener("scroll", updateProgress, { passive: true });
+    window.addEventListener("resize", updateProgress);
+    updateProgress();
 }
 
 
@@ -1256,6 +1314,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
     // SCROLL
     initializeScrollReveal();
+    initializeScrollProgress();
 
     // PAGE
     document.body.style.overflowX = "hidden";
